@@ -128,7 +128,7 @@ setInterval(floatingHearts, 800);
 // EXPLOSIÓN DE CORAZONES AL TOCAR UN ITEM POSITIVO
 // ------------------
 function explodeHearts(item) {
-    const emojis = ["💖","❤️","💕"]; // mini corazones
+   const emojis = ["🎉","💖","✨","💘","🌸"]; // mini corazones
   const centerX = window.innerWidth / 2;
   const centerY = window.innerHeight / 2;
 
