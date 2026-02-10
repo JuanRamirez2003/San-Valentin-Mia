@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti 💘</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section id="game" class="screen">
+  <h1>Atrapa 10 corazones ❤️</h1>
+  <p><span id="score">0</span> / 10</p>
+  <small>⚠️ Evita los emojis feos 😢💣</small>
+</section>
+
+<section id="story" class="screen hidden">
+  <p id="storyText"></p>
+  <button id="nextBtn">Siguiente 💕</button>
+</section>
+
+<section id="question" class="screen hidden">
+  <h1>¿Quieres ser mi San Valentín? 💘</h1>
+  <div class="buttons">
+    <button id="yesBtn">Sí 💖</button>
+    <button id="noBtn">No 💔</button>
+  </div>
+</section>
+
+<section id="final" class="screen hidden">
+  <h1>💘 Sabía que dirías que sí 💘</h1>
+  <p>Eres lo mejor que me pasó ❤️</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
