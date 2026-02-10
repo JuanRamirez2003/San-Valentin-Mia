@@ -17,14 +17,27 @@ document.body.addEventListener("click", () => {
 }, { once: true });
 function confetti() {
   const emojis = ["🎉","💖","✨","💘","🌸"];
+  const centerX = window.innerWidth / 2;
+  const centerY = window.innerHeight / 2;
+
   for (let i = 0; i < 50; i++) {
     const c = document.createElement("div");
     c.classList.add("confetti");
     c.textContent = emojis[Math.floor(Math.random() * emojis.length)];
-    c.style.left = Math.random() * 100 + "vw";
-    c.style.animationDuration = 2 + Math.random() * 2 + "s";
+
+    // posición inicial en el medio
+    c.style.left = centerX + "px";
+    c.style.top = centerY + "px";
+
+    // dirección aleatoria
+    const dx = (Math.random() - 0.5) * 800; // -400 a +400
+    const dy = (Math.random() - 0.5) * 800; // -400 a +400
+    c.style.setProperty("--dx", dx + "px");
+    c.style.setProperty("--dy", dy + "px");
+
     document.body.appendChild(c);
-    setTimeout(() => c.remove(), 4000);
+
+    setTimeout(() => c.remove(), 2000);
   }
 }
 

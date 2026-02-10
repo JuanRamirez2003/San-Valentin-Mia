@@ -90,16 +90,17 @@ button:active {
 .confetti {
   position: absolute;
   font-size: 22px;
-  animation: fall 3s linear forwards;
+  pointer-events: none;
+  animation: explode 2s forwards;
 }
 
-@keyframes fall {
-  from {
-    transform: translateY(-10vh) rotate(0deg);
+@keyframes explode {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
     opacity: 1;
   }
-  to {
-    transform: translateY(110vh) rotate(360deg);
+  100% {
+    transform: translate(var(--dx), var(--dy)) rotate(720deg);
     opacity: 0;
   }
 }
